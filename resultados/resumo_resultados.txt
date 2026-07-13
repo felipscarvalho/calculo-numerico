@@ -1,0 +1,19 @@
+RESUMO DOS RESULTADOS
+
+Velocidade estimada em t = 15 s:
+- Lagrange: 152.266615 pés/s
+- Newton: 152.266615 pés/s
+- Mínimos quadrados grau 2: 133.213607 pés/s
+- Mínimos quadrados grau 3: 148.406518 pés/s
+
+Métricas dos ajustes:
+- Grau 2: SSE=4304.132902, MSE=286.942193, RMSE=16.939368, R²=0.455651
+- Grau 3: SSE=528.126467, MSE=35.208431, RMSE=5.933669, R²=0.933207
+
+Distâncias calculadas:
+- Trapezios: 9855.000000 pés (3003.804000 metros)
+- Simpson: 9858.000000 pés (3004.718400 metros)
+- Lagrange: 9386.366275 pés (2860.964441 metros)
+- Newton: 9386.366275 pés (2860.964441 metros)
+- Ajuste grau 2: 9819.536652 pés (2992.994771 metros)
+- Ajuste grau 3: 9819.536652 pés (2992.994771 metros)
