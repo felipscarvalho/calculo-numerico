@@ -26,9 +26,7 @@ Foram utilizadas as seguintes bibliotecas:
   criação dos pontos usados nas curvas e resolução dos mínimos quadrados com
   `numpy.linalg.lstsq`;
 - **Pandas**: organização da tabela comparativa e exportação para CSV;
-- **Matplotlib**: construção e exportação dos gráficos em PNG com 300 DPI;
-- **pytest**: execução dos testes automatizados dos métodos numéricos e dos
-  arquivos gerados.
+- **Matplotlib**: construção e exportação dos gráficos em PNG;
 
 Também foram usados recursos da biblioteca padrão do Python:
 
@@ -36,9 +34,6 @@ Também foram usados recursos da biblioteca padrão do Python:
 - `pathlib`, para manipular diretórios e caminhos dos arquivos;
 - `collections.abc.Sequence`, para indicar que as funções recebem sequências
   numéricas sem exigir um tipo específico de lista.
-
-Não foi utilizada a biblioteca SciPy. Os métodos numéricos exigidos foram
-programados diretamente.
 
 ## Organização dos dados
 
@@ -77,7 +72,7 @@ calcular uma velocidade. Para a integração, os produtos da forma de Newton sã
 expandidos uma única vez para obter os coeficientes em potências crescentes.
 
 Lagrange e Newton representam o mesmo polinômio interpolador. Por isso, o
-programa e os testes comparam os valores e as integrais obtidos pelas duas
+programa compara os valores e as integrais obtidos pelas duas
 formas.
 
 ## Ajustes por mínimos quadrados
@@ -116,9 +111,7 @@ par. Os valores de índices ímpares recebem peso 4, enquanto os valores de
 1.
 
 No conjunto do problema existem 14 subintervalos, portanto o método pode ser
-aplicado a todos os dados. Sua implementação foi testada com um polinômio
-cúbico, para o qual Simpson 1/3 é exato, além de um teste que confirma a rejeição
-de uma quantidade ímpar de subintervalos.
+aplicado a todos os dados.
 
 ## Integração analítica dos polinômios
 
@@ -164,16 +157,7 @@ para produzir uma visualização contínua. São gerados cinco gráficos:
 5. resíduos dos ajustes.
 
 Todos os gráficos apresentam título, identificação dos eixos, unidades, grade e
-legenda. Os arquivos são salvos em PNG com resolução de 300 DPI.
-
-## Verificação computacional
-
-Os testes automatizados verificam propriedades matemáticas conhecidas e o
-funcionamento completo do programa. Entre os testes estão a passagem dos
-interpoladores pelos pontos fornecidos, a equivalência entre Lagrange e Newton,
-a exatidão dos trapézios para função linear, a exatidão de Simpson para
-polinômio cúbico, a integração de polinômios conhecidos e a geração dos arquivos
-finais.
+legenda. Os arquivos são salvos em PNG.
 
 Ao executar `main.py`, o programa realiza todos os cálculos, mostra a tabela
 comparativa no terminal e salva o CSV, o resumo textual e os gráficos na pasta
